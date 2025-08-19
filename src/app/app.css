@@ -1,0 +1,155 @@
+/* Style du conteneur principal */
+.todolist-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Style du titre */
+h2 {
+  text-align: center;
+  color: #343a40;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* Style du conteneur du compteur */
+.counter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  background-color: #e9ecef;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.counter-container p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+  color: #495057;
+}
+
+/* Style du conteneur des boutons du compteur */
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.counter-buttons button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+}
+
+.counter-buttons button:hover {
+  background-color: #0056b3;
+}
+
+/* Style du conteneur de l'ajout de tâche */
+.add-task-container {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.add-task-container input {
+  flex-grow: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+}
+
+.add-task-container button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+.add-task-container button:hover {
+  background-color: #218838;
+}
+
+/* Style de la liste non ordonnée */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Style de chaque élément de la liste (li) */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border-left: 5px solid #007bff;
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Style pour les paragraphes de texte */
+p {
+  margin: 0;
+  color: #495057;
+  flex-grow: 1;
+}
+
+/* Style du bouton "Supprimer" */
+button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #c82333;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+button:hover::before {
+  transform: translateX(0);
+}
+
+button:active {
+  transform: scale(0.98);
+}
